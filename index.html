@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Liquid Earth — DJ</title>
+  <meta name="description" content="Liquid Earth — DJ. Dates, releases, mixes, merch, booking." />
+  <link rel="canonical" href="https://liquidearth.com/" />
+
+  <meta property="og:title" content="Liquid Earth — DJ" />
+  <meta property="og:description" content="Dates, releases, mixes, merch, booking." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://liquidearth.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Font (playful but underground) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#0b1216;          /* deep blue-black */
+      --fog:#6f8a93;         /* misty blue-grey */
+      --ink:#e0321c;         /* saturated red */
+      --soft:rgba(255,255,255,.55);
+      --hair:rgba(255,255,255,.14);
+    }
+
+    *{box-sizing:border-box}
+
+    body{
+      margin:0;
+      font-family:"Syne",system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      background: radial-gradient(120% 120% at 50% 0%, #233b45 0%, var(--bg) 58%);
+      color:var(--fog);
+    }
+
+    a{color:inherit;text-decoration:none}
+    a:hover{opacity:.9}
+
+    .container{width:min(1100px, calc(100% - 44px)); margin:0 auto}
+
+    /* Hero */
+    .hero{padding:120px 0 60px}
+    .hero h1{
+      margin:0;
+      font-size:clamp(64px, 10vw, 140px);
+      font-weight:800;
+      letter-spacing:-0.06em;
+      color:var(--ink);
+      text-transform:lowercase;
+      line-height:.92;
+    }
+    .hero .lede{
+      margin:12px 0 0;
+      font-size:18px;
+      color:var(--fog);
+      max-width: 55ch;
+      letter-spacing:.01em;
+    }
+
+    /* Accordion */
+    .accordion{padding:20px 0 120px}
+
+    details{border-top:1px solid var(--hair)}
+    details:last-of-type{border-bottom:1px solid var(--hair)}
+
+    .section-title{
+      list-style:none;
+      font-size:clamp(36px, 6vw, 68px);
+      font-weight:800;
+      letter-spacing:-0.05em;
+      color:var(--ink);
+      cursor:pointer;
+      padding:34px 0 22px;
+      text-transform:lowercase;
+    }
+    .section-title::-webkit-details-marker{display:none}
+    .section-title::marker{content:""}
+
+    .section-title::after{
+      content:'+';
+      float:right;
+      font-weight:700;
+      opacity:.65;
+      transform: translateY(3px);
+    }
+    details[open] > .section-title::after{content:'–'}
+
+    .panel{padding: 0 0 34px}
+
+    /* List rows (poster-ish) */
+    .list{display:grid; gap:10px}
+    .row{
+      display:grid;
+      grid-template-columns: 90px 1fr auto;
+      gap:16px;
+      padding: 6px 0;
+      align-items:baseline;
+    }
+    .date{
+      color:var(--ink);
+      font-weight:700;
+      letter-spacing:.08em;
+      font-size:12px;
+      text-transform:uppercase;
+      opacity:.95;
+    }
+    .meta{
+      color:var(--soft);
+      font-size:12px;
+      letter-spacing:.10em;
+      text-transform:uppercase;
+      white-space:nowrap;
+      text-align:right;
+    }
+
+    /* Small footer line */
+    footer{
+      padding: 0 0 70px;
+      color: var(--soft);
+      font-size: 12px;
+      letter-spacing:.10em;
+      text-transform:uppercase;
+    }
+
+    @media (max-width: 760px){
+      .container{width:min(1100px, calc(100% - 28px))}
+      .row{grid-template-columns: 80px 1fr;}
+      .meta{grid-column: 1 / -1; text-align:left;}
+    }
+  </style>
+</head>
+<body>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>liquid earth</h1>
+        <p class="lede">dates · releases · mixes · merch · booking</p>
+      </div>
+    </section>
+
+    <section class="accordion">
+      <div class="container">
+
+        <details open>
+          <summary class="section-title">dates</summary>
+          <div class="panel">
+            <div class="list">
+              <div class="row"><div class="date">23.01</div><div>Redroom by CODA</div><div class="meta">Singapore</div></div>
+              <div class="row"><div class="date">24.01</div><div>Hacienda Festival</div><div class="meta">Bangkok</div></div>
+              <div class="row"><div class="date">30.01</div><div>Pools</div><div class="meta">Dali</div></div>
+              <div class="row"><div class="date">31.01</div><div>Clinic</div><div class="meta">Chengdu</div></div>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="section-title">releases</summary>
+          <div class="panel">
+            <div class="list">
+              <div class="row"><div class="date">2026</div><div>release title — label</div><div class="meta">digital</div></div>
+              <div class="row"><div class="date">2025</div><div>release title — label</div><div class="meta">vinyl</div></div>
+              <div class="row"><div class="date">2024</div><div>release title — label</div><div class="meta">digital</div></div>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="section-title">mixes</summary>
+          <div class="panel">
+            <div class="list">
+              <div class="row"><div class="date">2026</div><div>mix title</div><div class="meta">soundcloud</div></div>
+              <div class="row"><div class="date">2025</div><div>live @ venue</div><div class="meta">mixcloud</div></div>
+              <div class="row"><div class="date">2024</div><div>guest mix</div><div class="meta">radio</div></div>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="section-title">merch</summary>
+          <div class="panel">
+            <div class="list">
+              <div class="row"><div class="date">tee</div><div>tour shirt</div><div class="meta">sold out</div></div>
+              <div class="row"><div class="date">hood</div><div>logo hoodie</div><div class="meta">available</div></div>
+              <div class="row"><div class="date">print</div><div>australasia 2026 poster</div><div class="meta">available</div></div>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="section-title">booking</summary>
+          <div class="panel">
+            <div class="list">
+              <div class="row"><div class="date">agent</div><div>tangle agency</div><div class="meta">asia / anz</div></div>
+              <div class="row"><div class="date">email</div><div><a href="mailto:booking@liquidearth.com" style="color:var(--fog)">booking@liquidearth.com</a></div><div class="meta">inquiries</div></div>
+            </div>
+          </div>
+        </details>
+
+        <footer>
+          <div style="padding-top:38px">
+            <div>@liquidearthliquidlove · tangle agency · bassis asia</div>
+          </div>
+        </footer>
+
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
